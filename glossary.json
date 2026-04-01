@@ -1,0 +1,26 @@
+{
+  "term": "endocrisis regime",
+  "definition": "A persistent macroeconomic state where crisis conditions become self-reinforcing through endogenous mechanisms, such that the economy remains trapped in financial constraint equilibrium despite the absence of new exogenous shocks. Distinguished from temporary crisis episodes by the endogenous perpetuation of distressed conditions through feedback loops between leverage, credit constraints, and real economic activity.",
+  "etymology": "Greek prefix endo- (within, internal) + Latin crisis + French regime (system of government/rule). Combines the concept of internally-generated/endogenous crisis with regime-switching framework from macroeconomics. The construction emphasizes that the crisis state is not merely a temporary disruption but a distinct equilibrium regime maintained by internal economic dynamics.",
+  "field": "Macroeconomics",
+  "subfields": [
+    "Macroeconomics",
+    "Financial Economics",
+    "Agent-Based Modeling"
+  ],
+  "jel_codes": [
+    "E32",
+    "E44",
+    "G01"
+  ],
+  "synonyms": [
+    "internal-crisis persistence regime"
+  ],
+  "related_concepts": [
+    "Financial dominance",
+    "Regime-dependent instability",
+    "Macro fragility cycles"
+  ],
+  "first_usage": "2026",
+  "status": "emerging"
+}

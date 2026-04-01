@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "endocrisis regime",
+  "description": "A persistent macroeconomic state where crisis conditions become self-reinforcing through endogenous mechanisms, such that the economy remains trapped in financial constraint equilibrium despite the absence of new exogenous shocks. Distinguished from temporary crisis episodes by the endogenous perpetuation of distressed conditions through feedback loops between leverage, credit constraints, and real economic activity.",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "Economic Terminology",
+    "datePublished": "2026-02-17"
+  },
+  "termCode": "E32"
+}
